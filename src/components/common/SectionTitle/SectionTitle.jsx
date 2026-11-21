@@ -16,7 +16,7 @@ export const SectionTitle = ({
           initial={{ opacity: 0, y: 10 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="inline-block px-3 py-1 mb-3 text-xs font-semibold tracking-wider text-cyan-400 uppercase rounded-full bg-cyan-500/10 border border-cyan-500/20"
+          className="inline-block px-3.5 py-1 mb-3 text-xs font-semibold tracking-wider text-emerald-400 uppercase rounded-full bg-emerald-500/10 border border-emerald-500/25"
         >
           {badge}
         </motion.span>
@@ -49,7 +49,7 @@ export const SectionTitle = ({
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{ delay: 0.3, duration: 0.5 }}
-        className={`section-title-underline bg-gradient-to-r from-cyan-500 to-purple-600 ${
+        className={`section-title-underline bg-gradient-to-r from-emerald-400 via-teal-500 to-indigo-500 ${
           center ? 'mx-auto' : ''
         }`}
       />

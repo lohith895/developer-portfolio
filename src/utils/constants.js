@@ -1,9 +1,9 @@
 export const PERSONAL_INFO = {
   name: "Appala Lohith Venkata Guptha",
   shortName: "Appala Lohith",
-  title: "Software Engineer & Full Stack Developer",
-  tagline: "Designing scalable full-stack web and mobile applications with Java, Spring Boot, React.js, Node.js, and Flutter.",
-  bio: "Software Engineering graduate with hands-on experience designing and developing scalable full-stack web and mobile applications using Java, Spring Boot, React.js, Node.js, and Flutter. Passionate about designing reliable software, solving complex engineering problems, and building high-quality applications using OOP, RESTful APIs, and modern software engineering practices.",
+  title: "Software Engineer | Java & Spring Boot | Full-Stack Development",
+  tagline: "Building production-ready web applications with Java, Spring Boot, React.js, Node.js, MongoDB, and PostgreSQL.",
+  bio: "Software Engineer specializing in Java, Spring Boot, and full-stack application development, with hands-on experience building and maintaining production web applications using Spring Boot, React.js, Node.js, MongoDB, and PostgreSQL. Experienced in developing REST APIs, implementing JWT-based authentication and role-based access control, integrating third-party services, troubleshooting production issues, and optimizing application performance. Strong foundation in backend engineering with practical experience across frontend development, databases, security, and Agile software delivery.",
   location: "Vijayawada, Andhra Pradesh, India",
   email: "lohi.valli@gmail.com",
   phone: "+91 9121946531",
@@ -33,7 +33,7 @@ export const PAGE_NAV_LINKS = [
 
 export const STATS = [
   { label: "CGPA (B.Tech CSE-AI)", value: 7.82, suffix: "" },
-  { label: "Professional Roles", value: 3, suffix: "+" },
-  { label: "Production Projects", value: 2, suffix: "+" },
-  { label: "Certifications", value: 8, suffix: "+" }
+  { label: "Business Units Synced", value: 26, suffix: "" },
+  { label: "Query Latency (Cached)", value: 5, prefix: "<", suffix: "ms" },
+  { label: "Verified Certifications", value: 8, suffix: "+" }
 ];

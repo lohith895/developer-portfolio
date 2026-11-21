@@ -8,8 +8,8 @@ export const Hero = () => {
   return (
     <Section id="hero" className="min-h-screen pt-32 pb-20 flex items-center justify-center overflow-hidden">
       {/* Background Soft Glow Circles */}
-      <div className="absolute top-1/4 left-1/5 w-96 h-96 bg-blue-600/15 rounded-full blur-3xl pointer-events-none animate-pulse-glow" />
-      <div className="absolute bottom-1/4 right-1/5 w-96 h-96 bg-purple-600/15 rounded-full blur-3xl pointer-events-none animate-pulse-glow" />
+      <div className="absolute top-1/4 left-1/5 w-96 h-96 bg-emerald-600/15 rounded-full blur-3xl pointer-events-none animate-pulse-glow" />
+      <div className="absolute bottom-1/4 right-1/5 w-96 h-96 bg-indigo-600/15 rounded-full blur-3xl pointer-events-none animate-pulse-glow" />
 
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">

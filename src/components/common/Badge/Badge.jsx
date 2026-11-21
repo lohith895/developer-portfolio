@@ -8,10 +8,10 @@ export const Badge = ({
   className = '',
 }) => {
   const variants = {
-    cyan: 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20',
-    purple: 'bg-purple-500/10 text-purple-400 border border-purple-500/20',
-    pink: 'bg-pink-500/10 text-pink-400 border border-pink-500/20',
-    outline: 'bg-slate-800/40 text-slate-300 border border-slate-700',
+    cyan: 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/25',
+    purple: 'bg-indigo-500/10 text-indigo-300 border border-indigo-500/25',
+    pink: 'bg-teal-500/10 text-teal-300 border border-teal-500/25',
+    outline: 'bg-slate-800/50 text-slate-300 border border-slate-700',
   };
 
   const sizes = {

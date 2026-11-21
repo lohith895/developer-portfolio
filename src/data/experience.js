@@ -1,68 +1,75 @@
 export const EXPERIENCES = [
   {
     id: 1,
-    company: "B2B Infotech Pvt. Ltd.",
-    logoPlaceholder: "B2B",
-    role: "Trainee Software Employee",
-    duration: "Feb 2026 – Present",
+    company: "GNCS Private Limited",
+    logoPlaceholder: "GNCS",
+    role: "Software Engineer",
+    duration: "Sep 2026 – Present",
     location: "Vijayawada, India",
     type: "Full-Time",
-    technologies: ["React.js", "Node.js", "Express.js", "MongoDB", "Flutter", "REST APIs", "JWT", "GitLab"],
+    liveUrl: "https://appfinancedashboard.com",
+    linkLabel: "Live Site",
+    technologies: ["React.js", "Node.js", "MongoDB", "JWT", "Argon2", "RBAC", "Playwright", "In-Memory Cache"],
     achievements: [
-      "Developed and maintained scalable MERN stack web applications adhering to modern software engineering practices.",
-      "Designed and implemented secure RESTful APIs with JWT authentication and role-based access control (RBAC).",
-      "Built responsive cross-platform Flutter applications for Android and iOS mobile environments.",
-      "Designed MongoDB database schemas and optimized API endpoints for improved system performance.",
-      "Performed thorough testing, debugging, deployment, and defect resolution across development cycles.",
-      "Collaborated in Agile teams using Git and GitLab version control workflows."
+      "Built and maintained an enterprise financial dashboard using React, Node.js, and MongoDB, synchronizing accounting data across 26 business units.",
+      "Engineered an in-memory caching layer that reduced data query latency to <5ms and enabled continued access to cached data during connectivity interruptions.",
+      "Implemented secure JWT and Argon2-based authentication with role-based access control (RBAC) to enforce authorization across the application.",
+      "Developed forensic audit workflows with Excel export capabilities to support transaction-level analysis and audit tracking.",
+      "Automated critical application workflows using Playwright end-to-end testing to improve regression coverage and release reliability."
     ],
     highlightAchievements: [
-      { category: "Full-Stack (MERN)", text: "Developed & maintained scalable MERN stack applications." },
-      { category: "REST APIs & Security", text: "Designed RESTful APIs with JWT authentication & authorization." },
-      { category: "Mobile (Flutter)", text: "Built cross-platform Flutter applications for Android and iOS." },
-      { category: "Database & Performance", text: "Designed MongoDB schemas & optimized API response times." }
+      { category: "Enterprise Sync", text: "Synchronized accounting data across 26 business units in real time." },
+      { category: "Caching (<5ms)", text: "Engineered in-memory caching reducing query latency to <5ms with offline resilience." },
+      { category: "Security & Auth", text: "Implemented JWT + Argon2 authentication with granular RBAC." },
+      { category: "Audit & E2E QA", text: "Built forensic audit Excel exports and Playwright E2E regression suites." }
     ]
   },
   {
     id: 2,
-    company: "Blackbucks Pvt. Ltd.",
-    logoPlaceholder: "BB",
-    role: "AI/ML Intern",
-    duration: "May 2025 – July 2025",
-    location: "Remote",
-    type: "Internship",
-    technologies: ["Python", "Linear Regression", "Random Forest", "XGBoost", "Keras DNN", "Data Pipelines"],
+    company: "B2B Infotech Pvt. Ltd.",
+    logoPlaceholder: "B2B",
+    role: "Trainee Software Employee",
+    duration: "Feb 2026 – Aug 2026",
+    location: "Vijayawada, India",
+    type: "Full-Time",
+    liveUrl: "https://ai1shopping.com",
+    linkLabel: "Live Site",
+    technologies: ["MERN Stack", "Flutter", "Keycloak SSO", "MongoDB", "PM2", "Razorpay Payout API", "RBAC", "GitLab"],
     achievements: [
-      "Built fuel efficiency prediction models using Linear Regression, Random Forest, XGBoost, and Keras Deep Neural Networks (DNN).",
-      "Created end-to-end data preprocessing and feature engineering pipelines to normalize large datasets.",
-      "Automated model versioning, evaluation metrics tracking, and performance reporting.",
-      "Delivered production-ready predictive analytics solutions."
+      "Maintained a multi-portal B2B marketplace built with MERN and Flutter, resolving production issues across authentication, session management, and application workflows.",
+      "Diagnosed and resolved a production OTP authentication race condition and a PM2 clustering session-management issue by implementing a MongoDB-backed store with TTL-based automatic expiry.",
+      "Built a role-based authentication module and integrated Keycloak SSO supporting five user roles, while contributing to a three-phase security-hardening roadmap covering authentication, APIs, and infrastructure.",
+      "Integrated the Razorpay Payout API for merchant settlements and designed MongoDB schemas for core marketplace entities.",
+      "Collaborated in Agile development cycles using Git and GitLab for source control and team-based development."
     ],
     highlightAchievements: [
-      { category: "Predictive Analytics", text: "Built prediction models using XGBoost, Random Forest & Keras DNN." },
-      { category: "Feature Engineering", text: "Created data preprocessing & feature engineering pipelines." },
-      { category: "Automation", text: "Automated model versioning, evaluation metrics, and performance reporting." }
+      { category: "Production Stability", text: "Resolved OTP race condition & PM2 session clustering via MongoDB TTL store." },
+      { category: "Keycloak SSO & RBAC", text: "Integrated Keycloak SSO supporting 5 user roles & 3-phase security hardening." },
+      { category: "Payments (Razorpay)", text: "Integrated Razorpay Payout API for automated merchant settlements." },
+      { category: "Multi-Portal MERN & Flutter", text: "Maintained B2B marketplace portals and core MongoDB entity schemas." }
     ]
   },
   {
     id: 3,
-    company: "Aimers Society",
-    logoPlaceholder: "AS",
-    role: "Software Development Intern",
-    duration: "May 2024 – July 2024",
-    location: "Remote",
+    company: "Blackbucks Pvt. Ltd.",
+    logoPlaceholder: "BB",
+    role: "AI/ML Intern",
+    duration: "May 2025 – Jul 2025",
+    location: "Hyderabad, India",
     type: "Internship",
-    technologies: ["Generative AI", "NLP", "Python", "REST APIs", "Power BI", "React.js"],
+    liveUrl: "https://github.com/lohith895/Fuel-Efficiency-Prediction/blob/main/fuel.ipynb",
+    linkLabel: "GitHub Notebook",
+    technologies: ["Python", "Linear Regression", "Random Forest", "XGBoost", "Keras DNN", "Data Pipelines"],
     achievements: [
-      "Developed an AI-powered chatbot leveraging Generative AI algorithms and Natural Language Processing (NLP).",
-      "Integrated backend services and external APIs using secure REST API protocols.",
-      "Built interactive Power BI dashboards to visualize performance metrics and analytics.",
-      "Improved chatbot response accuracy and latency optimization through prompt engineering."
+      "Developed a fuel-efficiency prediction system using Linear Regression, Random Forest, XGBoost, and Keras-based Deep Neural Networks, comparing multiple models to evaluate mileage prediction performance.",
+      "Built end-to-end data pipelines covering data preprocessing, feature engineering, and statistical evaluation using real-world datasets.",
+      "Automated model versioning and report generation across 4+ model variants, improving reproducibility and reducing manual tracking.",
+      "Applied supervised learning and regression techniques to develop an end-to-end predictive analytics solution aligned with business requirements."
     ],
     highlightAchievements: [
-      { category: "Generative AI & NLP", text: "Developed AI-powered chatbot using Generative AI and NLP." },
-      { category: "Backend & REST APIs", text: "Integrated backend microservices using RESTful APIs." },
-      { category: "Data Analytics", text: "Built interactive Power BI dashboards for performance insights." }
+      { category: "Predictive Modeling", text: "Benchmarked Linear Regression, Random Forest, XGBoost & Keras DNN." },
+      { category: "Data Pipelines", text: "Built preprocessing, feature engineering & statistical evaluation pipelines." },
+      { category: "MLOps Automation", text: "Automated model versioning & reporting across 4+ model variants." }
     ]
   }
 ];

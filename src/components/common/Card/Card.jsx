@@ -12,10 +12,17 @@ export const Card = ({
 }) => {
   return (
     <motion.div
-      whileHover={hoverEffect ? { y: -6 } : {}}
-      transition={{ duration: 0.3, ease: 'easeOut' }}
+      whileHover={
+        hoverEffect
+          ? {
+              y: -6,
+              transition: { type: 'spring', stiffness: 320, damping: 22 },
+            }
+          : {}
+      }
+      whileTap={onClick ? { scale: 0.99 } : undefined}
       onClick={onClick}
-      className={`card-common glass-card ${
+      className={`card-common glass-card transition-colors duration-300 ${
         gradientBorder ? 'gradient-border' : ''
       } ${onClick ? 'cursor-pointer' : ''} ${className}`}
       {...props}

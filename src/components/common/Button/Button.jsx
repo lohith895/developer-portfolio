@@ -13,12 +13,12 @@ export const Button = ({
   disabled = false,
   ...props
 }) => {
-  const baseStyles = 'btn-common focus:ring-2 focus:ring-cyan-500/50';
+  const baseStyles = 'btn-common focus:ring-2 focus:ring-emerald-500/50';
 
   const variants = {
-    primary: 'bg-gradient-to-r from-cyan-500 via-blue-600 to-purple-600 text-white shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:scale-[1.02]',
-    secondary: 'bg-slate-800 text-slate-100 hover:bg-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 hover:scale-[1.02] border border-slate-700',
-    outline: 'border border-cyan-500/40 text-cyan-400 hover:bg-cyan-500/10 hover:border-cyan-500 hover:scale-[1.02]',
+    primary: 'bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 text-white shadow-lg shadow-emerald-500/20 hover:shadow-emerald-500/35 hover:scale-[1.02]',
+    secondary: 'bg-slate-800/90 text-slate-100 hover:bg-slate-700 hover:scale-[1.02] border border-slate-700/80',
+    outline: 'border border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/10 hover:border-emerald-400 hover:scale-[1.02]',
     ghost: 'text-slate-300 hover:bg-slate-800/50 hover:text-white',
   };
 

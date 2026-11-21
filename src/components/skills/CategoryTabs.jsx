@@ -20,7 +20,7 @@ export const CategoryTabs = ({ activeCategory, onSelectCategory }) => {
             {isActive && (
               <motion.div
                 layoutId="activeSkillTab"
-                className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full"
+                className="absolute inset-0 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-full shadow-lg shadow-emerald-500/25"
                 transition={{ type: "spring", stiffness: 380, damping: 30 }}
               />
             )}

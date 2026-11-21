@@ -4,27 +4,35 @@
   top: 0;
   left: 0;
   right: 0;
-  height: 80px;
+  height: 76px;
   z-index: 50;
-  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: padding 0.25s ease;
 }
 
-.navbar-scrolled {
-  background-color: rgba(15, 23, 42, 0.85);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+.navbar-scrolled-floating {
+  padding-top: 10px;
 }
 
 .navbar-transparent {
   background-color: transparent;
 }
 
-.navbar-hidden {
-  transform: translateY(-100%);
+html.light .navbar-root nav {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border-color: #cbd5e1 !important;
 }
 
-.navbar-visible {
-  transform: translateY(0);
+html.light .navbar-root nav button:not([aria-current="page"]) {
+  color: #475569 !important;
+}
+
+html.light .navbar-root nav button[aria-current="page"] {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border-color: #0f172a !important;
+}
+
+html.light .navbar-scrolled-floating > div {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+  border-color: #cbd5e1 !important;
 }

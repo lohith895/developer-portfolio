@@ -91,12 +91,24 @@ export const Resume = () => {
               <div className="space-y-4">
                 {EXPERIENCES.map((exp) => (
                   <div key={exp.id} className="glass-panel p-4 rounded-xl border border-slate-800 space-y-2">
-                    <div className="flex justify-between items-start">
+                    <div className="flex justify-between items-start gap-2">
                       <div>
-                        <h3 className="text-base font-bold text-slate-100">{exp.company}</h3>
+                        <div className="flex flex-wrap items-center gap-2">
+                          <h3 className="text-base font-bold text-slate-100">{exp.company}</h3>
+                          {exp.liveUrl && (
+                            <a
+                              href={exp.liveUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-[11px] font-semibold text-blue-400 hover:text-blue-300 underline"
+                            >
+                              {exp.linkLabel || 'Live Site'}
+                            </a>
+                          )}
+                        </div>
                         <span className="text-xs text-blue-400 font-semibold">{exp.role}</span>
                       </div>
-                      <span className="text-xs font-mono text-slate-400">{exp.duration}</span>
+                      <span className="text-xs font-mono text-slate-400 flex-shrink-0">{exp.duration}</span>
                     </div>
                     <ul className="list-disc list-inside text-xs text-slate-300 space-y-1">
                       {exp.achievements.slice(0, 3).map((ach, i) => (
@@ -140,11 +152,21 @@ export const Resume = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {CERTIFICATIONS_DATA.map((cert) => (
-                  <div key={cert.id} className="glass-panel p-3.5 rounded-xl border border-slate-800 flex items-center justify-between">
+                  <div key={cert.id} className="glass-panel p-3.5 rounded-xl border border-slate-800 flex items-center justify-between gap-2">
                     <div>
                       <h3 className="text-xs font-bold text-slate-200">{cert.title}</h3>
                       <span className="text-[11px] text-slate-400 block">{cert.issuer}</span>
                     </div>
+                    {cert.credentialUrl && (
+                      <a
+                        href={cert.credentialUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[11px] font-semibold text-blue-400 hover:text-blue-300 flex-shrink-0"
+                      >
+                        Verify
+                      </a>
+                    )}
                   </div>
                 ))}
               </div>

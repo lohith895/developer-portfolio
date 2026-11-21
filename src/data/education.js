@@ -6,36 +6,35 @@ export const EDUCATION_DATA = [
     institution: "PSCMRCET",
     location: "Vijayawada, India",
     period: "2022 – 2026",
-    grade: "CGPA: 7.82 / 10",
-    description: "Specializing in Artificial Intelligence, Software Engineering, Object-Oriented Programming, Data Structures & Algorithms, and Full-Stack Development.",
+    grade: "GPA: 7.82 / 10",
+    description: "Specialized in Computer Science and Artificial Intelligence, Object-Oriented Programming, Data Structures & Algorithms, and Full-Stack Software Engineering.",
     highlights: [
-      "Specialized in Computer Science & Artificial Intelligence coursework.",
-      "Hands-on technical projects in AI attendance monitoring and Java Spring Boot microservices.",
-      "Active team member in technical hackathons and department expos."
+      "President of Artificial Intelligence Inno Minds (AIIM) Club (Oct 2024 – Jan 2026).",
+      "Built production-grade projects in Java Spring Boot and Deep Learning Face Recognition."
     ]
   },
   {
     id: "edu-2",
     degree: "Intermediate",
-    field: "MPC (Mathematics, Physics, Chemistry)",
+    field: "PCM (Physics, Chemistry, Mathematics)",
     institution: "Sri Bhavishya Educational Academy",
     location: "Vijayawada, India",
     period: "2020 – 2022",
     grade: "Percentage: 68.5%",
-    description: "Higher secondary education with core specialization in mathematics, physics analysis, and computer science fundamentals.",
+    description: "Higher secondary education with core focus on Mathematics, Physics, and Chemistry.",
     highlights: [
-      "Solid analytical foundation in advanced calculus and computational physics."
+      "Built strong analytical foundations in mathematics and problem solving."
     ]
   },
   {
     id: "edu-3",
-    degree: "SSC (Secondary School Certificate)",
-    field: "General Secondary Education",
+    degree: "SSC – Matriculation",
+    field: "Secondary School Education",
     institution: "Nellore Ravindra Bharati School",
-    location: "Nellore, India",
+    location: "Vijayawada, India",
     period: "2019 – 2020",
     grade: "GPA: 9.85 / 10",
-    description: "Completed secondary education with top academic honors across Mathematics, Science, and Social Studies.",
+    description: "Completed secondary education with top academic distinction.",
     highlights: [
       "Graduated with high academic distinction (GPA 9.85/10)."
     ]
