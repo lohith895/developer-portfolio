@@ -1,6 +1,6 @@
 export const PERSONAL_INFO = {
   name: "Appala Lohith Venkata Guptha",
-  shortName: "Appala Lohith",
+  shortName: "Appala Lohith Venkata Guptha",
   title: "Software Engineer | Java & Spring Boot | Full-Stack Development",
   tagline: "Building production-ready web applications with Java, Spring Boot, React.js, Node.js, MongoDB, and PostgreSQL.",
   bio: "Software Engineer specializing in Java, Spring Boot, and full-stack application development, with hands-on experience building and maintaining production web applications using Spring Boot, React.js, Node.js, MongoDB, and PostgreSQL. Experienced in developing REST APIs, implementing JWT-based authentication and role-based access control, integrating third-party services, troubleshooting production issues, and optimizing application performance. Strong foundation in backend engineering with practical experience across frontend development, databases, security, and Agile software delivery.",

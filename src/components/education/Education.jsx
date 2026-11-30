@@ -13,13 +13,13 @@ import { scrollToElement, downloadResume } from '../../utils/helpers';
 
 export const Education = () => {
   return (
-    <Section id="education" bg="muted">
+    <Section id="education">
       <Container>
         {/* 1. Academic Education Section */}
         <div className="mb-16">
           <SectionTitle
-            badge={EDUCATION_HEADER.badge}
-            title={EDUCATION_HEADER.title}
+            badge="05 // Academics & Credentials"
+            title="EDUCATION"
             subtitle={EDUCATION_HEADER.subtitle}
           />
           <EducationTimeline educationList={EDUCATION_DATA} />
@@ -40,13 +40,13 @@ export const Education = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="glass-card p-8 rounded-3xl border border-blue-500/30 text-center space-y-4 shadow-2xl max-w-3xl mx-auto"
+          className="bg-zinc-950/80 backdrop-blur-xl p-8 sm:p-10 rounded-3xl border border-white/12 text-center space-y-4 shadow-2xl max-w-3xl mx-auto"
         >
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-100">
-            Interested in working together?
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-zinc-100">
+            Ready to review the full dossier?
           </h3>
-          <p className="text-sm text-slate-400 max-w-lg mx-auto leading-relaxed">
-            Download my complete curriculum vitae or get in touch directly to discuss full-time engineering opportunities.
+          <p className="text-sm text-zinc-400 max-w-lg mx-auto leading-relaxed">
+            Download my curriculum vitae or reach out directly to discuss software engineering opportunities.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">

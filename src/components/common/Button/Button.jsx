@@ -4,8 +4,8 @@ import './Button.css';
 
 export const Button = ({
   children,
-  variant = 'primary', // 'primary', 'secondary', 'outline', 'ghost'
-  size = 'md', // 'sm', 'md', 'lg'
+  variant = 'primary',
+  size = 'md',
   icon: Icon,
   className = '',
   onClick,
@@ -13,32 +13,40 @@ export const Button = ({
   disabled = false,
   ...props
 }) => {
-  const baseStyles = 'btn-common focus:ring-2 focus:ring-emerald-500/50';
+  const baseStyles =
+    'cursor-can-hover btn-common rounded-xl font-semibold transition-all duration-200 focus:outline-none';
 
   const variants = {
-    primary: 'bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 text-white shadow-lg shadow-emerald-500/20 hover:shadow-emerald-500/35 hover:scale-[1.02]',
-    secondary: 'bg-slate-800/90 text-slate-100 hover:bg-slate-700 hover:scale-[1.02] border border-slate-700/80',
-    outline: 'border border-emerald-500/40 text-emerald-400 hover:bg-emerald-500/10 hover:border-emerald-400 hover:scale-[1.02]',
-    ghost: 'text-slate-300 hover:bg-slate-800/50 hover:text-white',
+    primary:
+      'bg-zinc-100 text-zinc-950 hover:bg-white shadow-[0_0_25px_-8px_rgba(255,255,255,0.5)]',
+    secondary:
+      'bg-zinc-900/90 text-zinc-100 hover:bg-zinc-800 border border-white/12',
+    outline:
+      'border border-white/15 bg-white/5 text-zinc-100 hover:bg-white/12 hover:border-white/30',
+    ghost: 'text-zinc-300 hover:bg-white/8 hover:text-white',
   };
 
   const sizes = {
-    sm: 'px-3 py-1.5 text-xs gap-1.5',
+    sm: 'px-3.5 py-1.5 text-xs gap-1.5',
     md: 'px-5 py-2.5 text-sm gap-2',
-    lg: 'px-7 py-3.5 text-base gap-2.5',
+    lg: 'px-7 py-3.5 text-sm sm:text-base gap-2.5',
   };
 
   return (
     <motion.button
       whileTap={{ scale: disabled ? 1 : 0.97 }}
       type={type}
-      className={`${baseStyles} ${variants[variant]} ${sizes[size]} ${className}`}
+      className={`${baseStyles} ${variants[variant] || variants.primary} ${
+        sizes[size] || sizes.md
+      } ${className}`}
       onClick={onClick}
       disabled={disabled}
       {...props}
     >
-      {Icon && <Icon className="text-lg" />}
+      {Icon && <Icon className="text-sm shrink-0" />}
       <span>{children}</span>
     </motion.button>
   );
 };
+
+export default Button;

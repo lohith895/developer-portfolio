@@ -8,11 +8,11 @@ import { SectionTitle } from '../common/SectionTitle';
 
 export const About = () => {
   return (
-    <Section id="about" bg="muted">
+    <Section id="about">
       <Container>
         <SectionTitle
-          badge={ABOUT_DATA.badge}
-          title={ABOUT_DATA.heading}
+          badge="04 // Engineer Profile"
+          title="ABOUT ME"
           subtitle={ABOUT_DATA.subtitle}
         />
 

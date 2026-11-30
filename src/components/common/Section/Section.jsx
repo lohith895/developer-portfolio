@@ -1,15 +1,13 @@
 import React from 'react';
 import './Section.css';
 
-export const Section = ({ id, children, className = '', bg = 'transparent', ...props }) => {
-  const bgStyles = {
-    transparent: 'bg-transparent',
-    muted: 'bg-slate-900/40',
-    card: 'bg-slate-900/70',
-  };
-
+export const Section = ({ id, children, className = '', ...props }) => {
   return (
-    <section id={id} className={`section-wrapper ${bgStyles[bg] || ''} ${className}`} {...props}>
+    <section
+      id={id}
+      className={`section-wrapper bg-transparent relative z-10 py-24 sm:py-32 ${className}`}
+      {...props}
+    >
       {children}
     </section>
   );

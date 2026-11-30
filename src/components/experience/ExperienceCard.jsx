@@ -9,44 +9,46 @@ export const ExperienceCard = ({ item }) => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
-    <Card className="space-y-5 shadow-2xl border border-slate-800 hover:border-blue-500/40 transition-all duration-300">
+    <Card className="space-y-5 rounded-3xl bg-zinc-950/75 backdrop-blur-xl border border-white/10 hover:border-white/25 transition-all duration-300 shadow-2xl">
       {/* Header: Company & Role */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-800/80">
-        <div className="flex items-center gap-3.5">
-          {/* Logo Placeholder */}
-          <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 p-[1px] shadow-lg flex-shrink-0">
-            <div className="w-full h-full bg-slate-900 rounded-[15px] flex items-center justify-center font-mono font-black text-blue-400 text-xs">
-              {item.logoPlaceholder || "JOB"}
-            </div>
+      <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-5 border-b border-white/10">
+        <div className="flex items-start gap-4">
+          {/* Minimalist Monogram Tile */}
+          <div className="w-12 h-12 rounded-2xl bg-white/[0.04] border border-white/15 flex items-center justify-center font-mono font-bold text-zinc-100 text-xs flex-shrink-0">
+            {item.logoPlaceholder || 'DEV'}
           </div>
 
-          <div>
-            <div className="flex flex-wrap items-center gap-2">
-              <h3 className="text-xl font-bold text-slate-100">{item.company}</h3>
+          <div className="space-y-1">
+            <div className="flex flex-wrap items-center gap-2.5">
+              <h3 className="text-lg sm:text-xl font-bold text-zinc-100 tracking-tight">
+                {item.role}
+              </h3>
               {item.liveUrl && (
                 <a
                   href={item.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 hover:bg-blue-500/20 transition-colors"
+                  className="inline-flex items-center gap-1.5 text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-950 font-semibold hover:bg-white transition-colors"
                 >
-                  <span>{item.linkLabel || 'Live Site'}</span>
+                  <span>{item.linkLabel || 'Visit'}</span>
                   <FaExternalLinkAlt className="text-[9px]" />
                 </a>
               )}
             </div>
-            <span className="text-sm font-semibold text-blue-400 block">{item.role}</span>
+            <span className="text-sm font-mono text-zinc-400 block">
+              {item.company}
+            </span>
           </div>
         </div>
 
         {/* Date & Location */}
-        <div className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
-          <span className="flex items-center gap-1.5 glass-panel px-3 py-1 rounded-full font-mono text-slate-300">
-            <FaCalendarAlt className="text-blue-400" />
+        <div className="flex flex-wrap items-center gap-2 text-xs text-zinc-400">
+          <span className="flex items-center gap-1.5 bg-white/[0.04] border border-white/10 px-3 py-1 rounded-full font-mono text-zinc-200">
+            <FaCalendarAlt className="text-zinc-400 text-[10px]" />
             {item.duration}
           </span>
-          <span className="flex items-center gap-1.5 glass-panel px-3 py-1 rounded-full">
-            <FaMapMarkerAlt className="text-purple-400" />
+          <span className="flex items-center gap-1.5 bg-white/[0.03] border border-white/10 px-3 py-1 rounded-full font-mono text-zinc-400">
+            <FaMapMarkerAlt className="text-zinc-500 text-[10px]" />
             {item.location}
           </span>
         </div>
@@ -54,8 +56,8 @@ export const ExperienceCard = ({ item }) => {
 
       {/* Technology Stack Badges */}
       <div className="space-y-2">
-        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">
-          Technologies Used
+        <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-zinc-500 block">
+          Stack
         </span>
         <div className="flex flex-wrap gap-1.5">
           {item.technologies.map((tech) => (
@@ -81,15 +83,15 @@ export const ExperienceCard = ({ item }) => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden space-y-2 pt-3 border-t border-slate-800/80"
+            className="overflow-hidden space-y-2.5 pt-4 border-t border-white/10"
           >
-            <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">
-              Key Responsibilities & Accomplishments
+            <span className="text-[10px] font-mono uppercase tracking-[0.2em] text-zinc-500 block">
+              Responsibilities &amp; Impact
             </span>
-            <ul className="space-y-2 text-xs text-slate-300">
+            <ul className="space-y-2 text-xs sm:text-sm text-zinc-300">
               {item.achievements.map((ach, idx) => (
-                <li key={idx} className="flex items-start gap-2 leading-relaxed">
-                  <span className="w-1.5 h-1.5 rounded-full bg-blue-400 mt-1.5 flex-shrink-0" />
+                <li key={idx} className="flex items-start gap-2.5 leading-relaxed">
+                  <span className="w-1.5 h-1.5 rounded-full bg-zinc-300 mt-2 flex-shrink-0" />
                   <span>{ach}</span>
                 </li>
               ))}
@@ -99,13 +101,13 @@ export const ExperienceCard = ({ item }) => {
       </AnimatePresence>
 
       {/* Expand / Collapse Button */}
-      <div className="pt-2 flex justify-end">
+      <div className="pt-1 flex justify-end">
         <button
           onClick={() => setIsExpanded(!isExpanded)}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-400 hover:text-blue-300 transition-colors cursor-pointer"
+          className="inline-flex items-center gap-1.5 text-xs font-mono text-zinc-300 hover:text-white transition-colors cursor-pointer"
         >
-          <span>{isExpanded ? 'Hide Details' : 'View Details'}</span>
-          {isExpanded ? <FaChevronUp /> : <FaArrowRight />}
+          <span>{isExpanded ? 'Collapse details' : 'Expand details'}</span>
+          {isExpanded ? <FaChevronUp className="text-[10px]" /> : <FaArrowRight className="text-[10px]" />}
         </button>
       </div>
     </Card>

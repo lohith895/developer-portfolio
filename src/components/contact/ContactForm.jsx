@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import toast from 'react-hot-toast';
-import { FaPaperPlane, FaSpinner } from 'react-icons/fa';
+import { FaChevronRight, FaSpinner } from 'react-icons/fa';
 import { sendContactEmail } from '../../services/emailService';
 import { Button } from '../common/Button';
 
@@ -27,51 +27,54 @@ export const ContactForm = () => {
     setIsSubmitting(true);
     try {
       await sendContactEmail(formData);
-      toast.success('Thank you! Your message has been sent successfully.');
+      toast.success('Thank you! I will get back to you shortly.');
       setFormData({ name: '', email: '', subject: '', message: '' });
-    } catch (error) {
+    } catch {
       toast.error('Failed to send message. Please try again later.');
     } finally {
       setIsSubmitting(false);
     }
   };
 
+  const inputClasses =
+    'w-full px-4 py-3 rounded-xl bg-white/[0.03] border border-white/12 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-white focus:ring-1 focus:ring-white transition-all text-sm';
+
   return (
-    <form onSubmit={handleSubmit} className="space-y-4">
+    <form onSubmit={handleSubmit} className="space-y-5">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
-            Your Name *
+          <label className="block text-xs font-mono text-zinc-400 uppercase tracking-wider mb-2">
+            Full Name *
           </label>
           <input
             type="text"
             name="name"
             value={formData.name}
             onChange={handleChange}
-            placeholder="John Doe"
+            placeholder="Your Name"
             required
-            className="w-full px-4 py-3 rounded-xl glass-card border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+            className={inputClasses}
           />
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
-            Your Email *
+          <label className="block text-xs font-mono text-zinc-400 uppercase tracking-wider mb-2">
+            Email Address *
           </label>
           <input
             type="email"
             name="email"
             value={formData.email}
             onChange={handleChange}
-            placeholder="john@example.com"
+            placeholder="you@example.com"
             required
-            className="w-full px-4 py-3 rounded-xl glass-card border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+            className={inputClasses}
           />
         </div>
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
+        <label className="block text-xs font-mono text-zinc-400 uppercase tracking-wider mb-2">
           Subject
         </label>
         <input
@@ -79,24 +82,27 @@ export const ContactForm = () => {
           name="subject"
           value={formData.subject}
           onChange={handleChange}
-          placeholder="Project Inquiry / Job Opportunity"
-          className="w-full px-4 py-3 rounded-xl glass-card border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+          placeholder="Engineering Role / Project Collaboration"
+          className={inputClasses}
         />
       </div>
 
       <div>
-        <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider mb-2">
-          Message *
+        <label className="block text-xs font-mono text-zinc-400 uppercase tracking-wider mb-2">
+          Your Message *
         </label>
         <textarea
           name="message"
           rows="5"
           value={formData.message}
           onChange={handleChange}
-          placeholder="Write your message here..."
+          placeholder="Tell me about the role, timeline, or system you're building..."
           required
-          className="w-full px-4 py-3 rounded-xl glass-card border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all resize-none"
+          className={`${inputClasses} resize-none`}
         />
+        <p className="text-[11px] font-mono text-zinc-500 mt-2">
+          I&apos;ll never share your data with anyone else. Pinky promise!
+        </p>
       </div>
 
       <Button
@@ -104,11 +110,13 @@ export const ContactForm = () => {
         variant="primary"
         size="lg"
         disabled={isSubmitting}
-        icon={isSubmitting ? FaSpinner : FaPaperPlane}
+        icon={isSubmitting ? FaSpinner : FaChevronRight}
         className="w-full"
       >
-        {isSubmitting ? 'Sending Message...' : 'Send Message'}
+        {isSubmitting ? 'Please wait...' : 'Send Message'}
       </Button>
     </form>
   );
 };
+
+export default ContactForm;

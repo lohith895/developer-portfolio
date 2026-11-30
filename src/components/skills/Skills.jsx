@@ -19,12 +19,12 @@ export const Skills = () => {
   }, [activeCategory]);
 
   return (
-    <Section id="skills" bg="muted">
+    <Section id="skills">
       <Container>
         <SectionTitle
-          badge="Technical Proficiency"
-          title="Skills & Tech Stack"
-          subtitle="Explore my technology stack across languages, backend frameworks, frontend, mobile apps, databases, and software engineering principles."
+          badge="01 // Tech Stack"
+          title="SKILLS"
+          subtitle="(hint: hover any tile for its radial aura — or press keys on the 3D hero deck)"
         />
 
         {/* Category Tabs */}
@@ -37,11 +37,11 @@ export const Skills = () => {
         <SkillGrid skills={filteredSkills} />
 
         {/* Core Strengths Section */}
-        <div className="mt-14 space-y-4">
-          <h3 className="text-sm font-bold uppercase tracking-wider text-slate-400 text-center">
-            Software Engineering Capabilities & Core Strengths
+        <div className="mt-16 space-y-5">
+          <h3 className="text-[11px] font-mono uppercase tracking-[0.25em] text-zinc-500 text-center">
+            Engineering Principles &amp; Core Capabilities
           </h3>
-          <div className="flex flex-wrap items-center justify-center gap-3 max-w-4xl mx-auto">
+          <div className="flex flex-wrap items-center justify-center gap-2.5 max-w-4xl mx-auto">
             {CORE_STRENGTHS.map((strength, idx) => (
               <StrengthCard key={strength} title={strength} index={idx} />
             ))}

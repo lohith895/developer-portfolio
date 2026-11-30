@@ -202,26 +202,28 @@ export const PROJECTS = [
   },
   {
     id: "accountants-career-platform",
-    title: "AccountantsCareer.com — Accountant",
+    title: "AccountantsCareer.com — AI Recruitment Platform",
     category: "Automation & AI",
     duration: "2026",
-    shortDescription: "AI- and automation-driven career platform tailored for accountants and finance professionals, streamlining job matching, profile workflows, and candidate discovery.",
-    fullDescription: "AccountantsCareer.com is an Automation & AI-powered career and recruitment platform built specifically for accountants, tax professionals, and finance teams. It combines intelligent role matching, automated candidate/job workflows, and domain-focused screening to connect accounting talent with employers faster.",
-    overview: "Connects accounting and finance professionals with employers through AI-assisted matching and automated recruitment workflows.",
+    shortDescription: "AI- and automation-driven career platform tailored for accountants and finance professionals, streamlining job matching, AI interviews, and candidate discovery.",
+    fullDescription: "AccountantsCareer.com is a live Automation & AI-powered career and recruitment platform built specifically for accountants, tax professionals, and finance teams. It combines intelligent domain-specific role matching, automated HR/employer vacancy publishing, and real-time candidate workflows to connect accounting talent with employers faster.",
+    overview: "Connects accounting and finance professionals with employers through AI-assisted matching and automated recruitment workflows at www.accountantscareer.com.",
     problem: "Generic job boards lack accounting-domain filtering (GST, Tally, statutory audit, taxation) and rely on slow manual candidate screening.",
-    solution: "Engineered an Automation & AI-driven platform with domain-specific profile structuring, automated workflow triggers, and intelligent role matching.",
-    featured: false,
+    solution: "Engineered a full-stack Next.js + NestJS + MongoDB platform with domain-specific profile structuring, automated HR recruitment triggers, JWT RBAC, and AI-assisted screening.",
+    featured: true,
     image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1000&auto=format&fit=crop",
     images: [
       "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1000&auto=format&fit=crop"
     ],
-    technologies: ["Automation", "AI Matching", "React.js", "Node.js", "REST APIs"],
+    technologies: ["Next.js", "NestJS", "TypeScript", "MongoDB", "AI Matching", "JWT RBAC", "REST APIs"],
     features: [
-      { title: "AI-Assisted Role Matching", description: "Matches accounting candidates to roles based on domain skills like GST, audit, and taxation." },
-      { title: "Automated Recruitment Workflows", description: "Streamlines candidate shortlisting, notifications, and application tracking." },
-      { title: "Domain-Specific Profiles", description: "Structured profiles tailored for finance, tax, and chartered accounting careers." }
+      { title: "AI-Assisted Role Matching", description: "Matches accounting candidates to roles based on domain skills like GST, audit, Tally, and taxation." },
+      { title: "Automated Employer & HR Workflows", description: "Instant vacancy publishing, candidate shortlisting, notifications, and end-to-end application tracking." },
+      { title: "Domain-Specific Finance Profiles", description: "Structured profiles tailored for finance, tax, and chartered accounting careers across India." }
     ],
-    architecture: ["React.js Web Platform", "AI Matching Engine", "Automated Workflow Backend"]
+    architecture: ["Next.js Web Platform", "NestJS REST Backend", "MongoDB Store + JWT RBAC", "AI Matching & Automation Engine"],
+    demo: "https://www.accountantscareer.com",
+    liveUrl: "https://www.accountantscareer.com"
   }
 ];
 

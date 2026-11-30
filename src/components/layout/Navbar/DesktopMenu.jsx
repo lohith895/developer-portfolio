@@ -5,19 +5,20 @@ export const DesktopMenu = ({ activeSection, isHomePage, onNavigate }) => {
   return (
     <nav
       aria-label="Primary Navigation"
-      className="hidden lg:flex items-center gap-1 p-1 rounded-full bg-slate-900/75 backdrop-blur-xl border border-slate-800/90 shadow-lg shadow-black/20"
+      className="hidden lg:flex items-center gap-1 p-1 rounded-full bg-zinc-950/70 backdrop-blur-xl border border-white/10"
     >
       {navLinks.map((link) => {
         const isActive = isHomePage && activeSection === link.section;
         return (
           <button
             key={link.id}
+            type="button"
             onClick={() => onNavigate(link.section)}
             aria-current={isActive ? 'page' : undefined}
-            className={`px-3.5 py-1.5 text-xs font-semibold rounded-full transition-colors duration-200 cursor-pointer flex items-center justify-center ${
+            className={`cursor-can-hover px-3.5 py-1.5 text-xs font-medium rounded-full transition-all duration-200 cursor-pointer flex items-center justify-center ${
               isActive
-                ? 'bg-slate-800 text-slate-50 border border-slate-700/90 shadow-sm'
-                : 'text-slate-400 hover:text-slate-100 hover:bg-slate-800/40 border border-transparent'
+                ? 'bg-zinc-100 text-zinc-950 font-semibold shadow-sm'
+                : 'text-zinc-400 hover:text-zinc-100 hover:bg-white/5'
             }`}
           >
             {link.name}

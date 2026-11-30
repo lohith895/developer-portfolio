@@ -4,7 +4,7 @@ import { DEFAULT_SEO, PAGE_TITLES } from './seoConfig';
 
 export const ProjectSEO = ({ project }) => {
   const title = project
-    ? `${project.title} | Case Study by Appala Lohith`
+    ? `${project.title} | Case Study by Appala Lohith Venkata Guptha`
     : PAGE_TITLES.projects;
 
   const description = project

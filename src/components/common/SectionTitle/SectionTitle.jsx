@@ -1,6 +1,5 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import './SectionTitle.css';
 
 export const SectionTitle = ({
   badge = '',
@@ -10,49 +9,49 @@ export const SectionTitle = ({
   className = '',
 }) => {
   return (
-    <div className={`section-title-wrapper ${center ? 'text-center' : 'text-left'} ${className}`}>
+    <div
+      className={`mb-14 sm:mb-20 ${
+        center ? 'text-center' : 'text-left'
+      } ${className}`}
+    >
       {badge && (
         <motion.span
-          initial={{ opacity: 0, y: 10 }}
+          initial={{ opacity: 0, y: 8 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="inline-block px-3.5 py-1 mb-3 text-xs font-semibold tracking-wider text-emerald-400 uppercase rounded-full bg-emerald-500/10 border border-emerald-500/25"
+          className="inline-block px-3 py-1 mb-4 font-mono text-[11px] font-medium tracking-[0.22em] text-zinc-400 uppercase rounded-full bg-white/5 border border-white/10"
         >
           {badge}
         </motion.span>
       )}
 
-      <motion.h2
-        initial={{ opacity: 0, y: 15 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ delay: 0.1 }}
-        className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-100 tracking-tight"
-      >
-        {title}
-      </motion.h2>
+      <div className="overflow-hidden">
+        <motion.h2
+          initial={{ opacity: 0, y: 28, filter: 'blur(6px)' }}
+          whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+          className="font-display text-4xl sm:text-5xl md:text-7xl font-bold text-zinc-100 uppercase tracking-tight leading-[1.04]"
+        >
+          {title}
+        </motion.h2>
+      </div>
 
       {subtitle && (
         <motion.p
-          initial={{ opacity: 0, y: 15 }}
+          initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: 0.2 }}
-          className="mt-4 text-base sm:text-lg text-slate-400 max-w-2xl mx-auto"
+          transition={{ delay: 0.15, duration: 0.45 }}
+          className={`mt-4 text-sm sm:text-base text-zinc-400 max-w-2xl leading-relaxed ${
+            center ? 'mx-auto' : ''
+          }`}
         >
           {subtitle}
         </motion.p>
       )}
-
-      <motion.div
-        initial={{ scaleX: 0 }}
-        whileInView={{ scaleX: 1 }}
-        viewport={{ once: true }}
-        transition={{ delay: 0.3, duration: 0.5 }}
-        className={`section-title-underline bg-gradient-to-r from-emerald-400 via-teal-500 to-indigo-500 ${
-          center ? 'mx-auto' : ''
-        }`}
-      />
     </div>
   );
 };
+
+export default SectionTitle;

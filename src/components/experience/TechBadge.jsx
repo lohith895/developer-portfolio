@@ -3,7 +3,7 @@ import { Badge } from '../common/Badge';
 
 export const TechBadge = ({ name }) => {
   return (
-    <Badge variant="cyan" size="sm" className="font-mono">
+    <Badge variant="default" size="sm" className="font-mono">
       {name}
     </Badge>
   );

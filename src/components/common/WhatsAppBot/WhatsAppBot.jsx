@@ -5,7 +5,7 @@ import { PERSONAL_INFO } from '../../../utils/constants';
 
 export const WhatsAppBot = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const whatsappUrl = `https://wa.me/${PERSONAL_INFO.phone.replace(/[^0-9]/g, '')}?text=Hi%20${encodeURIComponent(PERSONAL_INFO.shortName)},%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!`;
+  const whatsappUrl = `https://wa.me/${PERSONAL_INFO.phone.replace(/[^0-9]/g, '')}?text=Hi%20${encodeURIComponent(PERSONAL_INFO.name)},%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!`;
 
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end select-none">

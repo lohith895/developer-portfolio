@@ -10,8 +10,8 @@ export const Experience = () => {
     <Section id="experience">
       <Container size="md">
         <SectionTitle
-          badge={EXPERIENCE_HEADER.badge}
-          title={EXPERIENCE_HEADER.title}
+          badge="02 // Career Timeline"
+          title="EXPERIENCE"
           subtitle={EXPERIENCE_HEADER.subtitle}
         />
 

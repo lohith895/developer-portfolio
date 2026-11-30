@@ -16,9 +16,9 @@ export const AboutContent = () => {
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-2xl sm:text-3xl font-bold text-slate-100"
+          className="text-2xl sm:text-3xl font-bold text-zinc-100"
         >
-          Passionate Software Engineer & Problem Solver
+          Full-Stack Engineer &amp; Systems Builder
         </motion.h3>
 
         {ABOUT_DATA.story.map((paragraph, idx) => (
@@ -27,8 +27,8 @@ export const AboutContent = () => {
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ delay: 0.1 * idx }}
-            className="text-slate-300 text-base leading-relaxed"
+            transition={{ delay: 0.08 * idx }}
+            className="text-zinc-300 text-base leading-relaxed"
           >
             {paragraph}
           </motion.p>
@@ -38,16 +38,16 @@ export const AboutContent = () => {
       {/* Checkmarks Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
         {ABOUT_DATA.checkmarks.map((item, idx) => (
-          <div key={idx} className="flex items-center gap-2 text-slate-300">
-            <FaCheckCircle className="text-blue-400 text-sm flex-shrink-0" />
-            <span className="text-xs font-semibold">{item}</span>
+          <div key={idx} className="flex items-center gap-2.5 text-zinc-300">
+            <FaCheckCircle className="text-zinc-200 text-xs flex-shrink-0" />
+            <span className="text-xs font-mono">{item}</span>
           </div>
         ))}
       </div>
 
       {/* Highlights Grid */}
       <div className="space-y-3 pt-4">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
+        <h4 className="text-[11px] font-mono uppercase tracking-[0.2em] text-zinc-500">
           Core Focus Areas
         </h4>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -59,8 +59,8 @@ export const AboutContent = () => {
 
       {/* Engineering Strength Cards */}
       <div className="space-y-3 pt-2">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400">
-          Engineering Approach & Strengths
+        <h4 className="text-[11px] font-mono uppercase tracking-[0.2em] text-zinc-500">
+          Engineering Approach &amp; Strengths
         </h4>
         <div className="flex flex-wrap gap-2">
           {STRENGTHS.map((strength) => {
@@ -68,9 +68,9 @@ export const AboutContent = () => {
             return (
               <span
                 key={strength.name}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl glass-card border border-slate-800 text-xs font-medium text-slate-200"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-zinc-950/75 border border-white/10 text-xs font-mono text-zinc-200"
               >
-                <Icon className="text-blue-400 text-xs" />
+                <Icon className="text-zinc-400 text-xs" />
                 <span>{strength.name}</span>
               </span>
             );
@@ -86,11 +86,13 @@ export const AboutContent = () => {
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="glass-card p-6 rounded-2xl border border-blue-500/30 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left shadow-xl"
+        className="bg-zinc-950/80 backdrop-blur-xl p-6 rounded-3xl border border-white/12 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left shadow-2xl"
       >
         <div>
-          <h4 className="text-lg font-bold text-slate-100">{ABOUT_DATA.ctaText}</h4>
-          <p className="text-xs text-slate-400 mt-1">Available for full-time roles, contract engineering, & innovative projects.</p>
+          <h4 className="text-lg font-bold text-zinc-100">{ABOUT_DATA.ctaText}</h4>
+          <p className="text-xs font-mono text-zinc-400 mt-1">
+            Available for full-time engineering roles, contracts &amp; collaborations.
+          </p>
         </div>
         <Button
           variant="primary"
